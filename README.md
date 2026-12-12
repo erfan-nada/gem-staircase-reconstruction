@@ -11,6 +11,18 @@ This repo holds the repair, alignment, optimization, gap infill and PWA demo bui
 
 Start with `Documentation/reconstruction_report.md`. To run the demo, see `Exports/demo/README.md`.
 
-Large binary files (meshes, textures, .blend) are stored with **Git LFS**. Run `git lfs install` before cloning.
+## 3D files (scans, meshes, textures, .blend)
+
+The large 3D files are not in the Git history. They are attached to the **[3D assets release](https://github.com/erfan-nada/gem-staircase-reconstruction/releases/tag/3d-assets)** as three archives:
+
+| Archive | Contents |
+|---|---|
+| `gem-3d-original.zip` | Source scans and reference photos (`Original/`) |
+| `gem-3d-working.zip` | Intermediate meshes, alignment data and .blend files (`Working/`) |
+| `gem-3d-exports.zip` | Final .glb / .usdz / .blend exports and textures (`Exports/`) |
+
+Unzip them into the repository root: each archive keeps its folder paths, so the files land where the scripts and reports expect them.
+
+The repo itself still holds everything needed for the docs and the demo: report screenshots, demo icons, and the two models the demo loads (`Exports/gem_polished_draco.glb`, `Exports/gem_environment_draco.glb`).
 
 Status: work in progress. Erfan's placement is an architecture-constrained estimate, the infill layers are estimates, and the exhibits are not yet identified.
